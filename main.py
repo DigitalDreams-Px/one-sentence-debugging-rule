@@ -6,10 +6,12 @@ to /output/entry.txt, the path the make.fun gate checks.
 Pure Python standard library; deterministic output.
 """
 
+# Writes the one-sentence debugging rule to /output/entry.txt.
 import os
 
+# The rule: reproduce the bug before changing a line.
 RULE = (
-    "Before you change a line, make the bug fail on demand \u2014 "
+    "Before you change a line, make the bug fail on demand — "
     "a bug you can't reproduce is a bug you can't prove you fixed."
 )
 
