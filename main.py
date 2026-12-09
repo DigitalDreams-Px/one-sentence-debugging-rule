@@ -11,7 +11,7 @@ import os
 
 # The rule: reproduce the bug before changing a line.
 RULE = (
-    "Before you change a line, make the bug fail on demand — "
+    "Before you change a line, make the bug fail on demand \u2014 "
     "a bug you can't reproduce is a bug you can't prove you fixed."
 )
 
